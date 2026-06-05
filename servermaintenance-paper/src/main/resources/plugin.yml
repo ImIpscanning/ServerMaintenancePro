@@ -1,0 +1,38 @@
+name: ServerMaintenancePro
+main: com.imipscanning.servermaintenance.paper.ServerMaintenancePaperPlugin
+version: ${version}
+api-version: "1.20"
+author: ImIpscanning
+folia-supported: true
+
+commands:
+  maintenance:
+    aliases: [maint]
+    description: ServerMaintenance Pro command
+    permission: servermaintenance.command.use
+
+permissions:
+  servermaintenance.admin:
+    default: op
+  servermaintenance.bypass.global:
+    default: op
+  servermaintenance.bypass.server:
+    default: op
+  servermaintenance.command.use:
+    default: op
+  servermaintenance.command.reload:
+    default: op
+  servermaintenance.command.schedule:
+    default: op
+  servermaintenance.command.cancel:
+    default: op
+  servermaintenance.command.status:
+    default: op
+  servermaintenance.command.kick:
+    default: op
+  servermaintenance.command.discord:
+    default: op
+  servermaintenance.command.gui:
+    default: op
+  servermaintenance.command.hub:
+    default: op

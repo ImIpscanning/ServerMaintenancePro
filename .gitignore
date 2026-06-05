@@ -1,0 +1,10 @@
+.gradle/
+build/
+**/build/
+out/
+*.log
+*.tmp
+*.corrupt-*
+maintenance-state.json
+.idea/
+*.iml

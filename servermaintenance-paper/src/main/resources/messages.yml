@@ -1,0 +1,72 @@
+prefix: "&8[&bServerMaintenance&8] "
+
+decorations:
+  line: "&8&m------------------------------------"
+  primary: "&b"
+  secondary: "&f"
+  error: "&c"
+  success: "&a"
+  warning: "&e"
+
+help:
+  header:
+    - "&8&m------------------------------------"
+    - "&b&lServerMaintenance Pro &8>> &fAyuda"
+    - "&8&m------------------------------------"
+  footer:
+    - "&8&m------------------------------------"
+    - "&7Pagina &f%page%&7/&f%pages% &8| &7Usa &f/maint help %next_page%"
+    - "&8&m------------------------------------"
+
+hub:
+  header:
+    - "&8&m------------------------------------"
+    - "&b&lServerMaintenance Pro &8>> &fPanel"
+    - "&8&m------------------------------------"
+  button_format: "&b[%name%] &7%description%"
+  footer:
+    - "&8&m------------------------------------"
+
+errors:
+  no_permission: "&cNo tienes permiso para usar esto."
+  invalid_usage: "&cComando invalido."
+  invalid_server: "&cEse servidor no existe."
+  invalid_time: "&cTiempo invalido. Usa formatos como 10s, 5m, 1h o 2d."
+  already_enabled: "&eEse mantenimiento ya esta activo."
+  already_disabled: "&eEse mantenimiento no esta activo."
+  schedule_exists: "&eYa existe una programacion para ese objetivo."
+  no_schedule: "&cNo hay programacion para ese objetivo."
+  discord_not_configured: "&cDiscord webhook no esta configurado."
+
+success:
+  global_enabled: "&aMantenimiento global activado. Razon: &f%reason%"
+  global_disabled: "&aMantenimiento global desactivado."
+  server_enabled: "&aMantenimiento activado para &f%server%&a. Razon: &f%reason%"
+  server_disabled: "&aMantenimiento desactivado para &f%server%&a."
+  scheduled: "&aMantenimiento programado para &f%target% &aen &f%time%&a."
+  cancelled: "&aProgramacion cancelada para &f%target%&a."
+  reloaded: "&aConfiguracion recargada correctamente."
+  discord_test_sent: "&aMensaje de prueba enviado a Discord."
+
+maintenance:
+  join_denied_global: "&cEl network esta en mantenimiento. Razon: &f%reason%"
+  join_denied_server: "&cEl servidor &f%server% &cesta en mantenimiento. Razon: &f%reason%"
+  fallback_failed: "&cNo hay lobby disponible. Intentalo mas tarde."
+  countdown: "&eMantenimiento de &f%target% &een &c%time%&e. Razon: &f%reason%"
+  bypass_notice: "&eAcceso permitido usando bypass para &f%target%&e."
+  local_status_join: "&eEste servidor esta marcado en mantenimiento. Razon: &f%reason%"
+  activated_local: "&eMantenimiento activado para &f%target%&e. Razon: &f%reason%"
+
+status:
+  header:
+    - "&8&m------------------------------------"
+    - "&b&lServerMaintenance Pro &8>> &fEstado"
+    - "&8&m------------------------------------"
+  line_global: "&7Global: %status%"
+  line_reason: "&7Razon: &f%reason%"
+  line_servers: "&7Servidores en mantenimiento: &f%servers%"
+  line_schedules: "&7Programados: &f%schedules%"
+  line_fallback: "&7Fallback: &f%fallback%"
+  line_discord: "&7Discord: %discord_status%"
+  footer:
+    - "&8&m------------------------------------"

@@ -1,0 +1,46 @@
+settings:
+  server_name: "survival"
+  sync_with_velocity: true
+  visual_countdown: true
+  persist_state: true
+  storage_file: "maintenance-state.json"
+  default_reason: "Servidor en mantenimiento."
+
+visuals:
+  chat: true
+  title: true
+  actionbar: true
+  bossbar: true
+  bossbar_color: "RED"
+  bossbar_style: "SOLID"
+
+countdown:
+  announce_times:
+    - "30m"
+    - "15m"
+    - "10m"
+    - "5m"
+    - "1m"
+    - "30s"
+    - "10s"
+    - "5s"
+    - "4s"
+    - "3s"
+    - "2s"
+    - "1s"
+
+hub:
+  gui_enabled: true
+  chat_hub_enabled: true
+  open_gui_when_using_maint_without_args: true
+
+sounds:
+  enabled: true
+  click: "UI_BUTTON_CLICK"
+  error: "ENTITY_VILLAGER_NO"
+  success: "ENTITY_EXPERIENCE_ORB_PICKUP"
+
+discord:
+  enabled: false
+  webhook_url: ""
+  username: "ServerMaintenance"

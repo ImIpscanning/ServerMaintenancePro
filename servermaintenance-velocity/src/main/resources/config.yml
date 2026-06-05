@@ -1,0 +1,61 @@
+settings:
+  language: "es"
+  persist_state: true
+  storage_file: "maintenance-state.json"
+  default_reason: "Servidor en mantenimiento."
+  allow_bypass_join: true
+  redirect_to_fallback: true
+  kick_if_no_fallback: true
+  send_players_on_server_maintenance: true
+  keep_bypass_players_inside: true
+
+fallback_servers:
+  - "lobby"
+  - "lobby2"
+
+maintenance:
+  global:
+    enabled: false
+    reason: ""
+  servers: {}
+
+countdown:
+  enabled: true
+  announce_times:
+    - "30m"
+    - "15m"
+    - "10m"
+    - "5m"
+    - "1m"
+    - "30s"
+    - "10s"
+    - "5s"
+    - "4s"
+    - "3s"
+    - "2s"
+    - "1s"
+
+discord:
+  enabled: false
+  webhook_url: ""
+  username: "ServerMaintenance"
+  avatar_url: ""
+  notify_on_enable: true
+  notify_on_disable: true
+  notify_on_schedule: true
+  notify_on_cancel: true
+  notify_on_countdown: false
+  cooldown_seconds: 15
+
+permissions:
+  admin: "servermaintenance.admin"
+  bypass_global: "servermaintenance.bypass.global"
+  bypass_server: "servermaintenance.bypass.server"
+
+hub:
+  enabled: true
+  clickable: true
+  show_only_allowed_buttons: true
+
+proxy_ping:
+  enabled: false

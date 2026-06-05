@@ -1,0 +1,93 @@
+main_menu:
+  title: "&8ServerMaintenance Pro"
+  size: 45
+  filler:
+    enabled: true
+    material: "GRAY_STAINED_GLASS_PANE"
+    name: " "
+  items:
+    status:
+      slot: 10
+      material: "NETHER_STAR"
+      name: "&bEstado del mantenimiento"
+      lore:
+        - "&7Mira el estado actual del network."
+        - ""
+        - "&eClick para ver estado."
+      command: "maint status"
+      permission: "servermaintenance.command.status"
+
+    global_on:
+      slot: 12
+      material: "REDSTONE_BLOCK"
+      name: "&cActivar mantenimiento global"
+      lore:
+        - "&7Activa mantenimiento en todo el network."
+        - ""
+        - "&eClick para sugerir comando."
+      suggest_command: "maint on global "
+      permission: "servermaintenance.admin"
+
+    global_off:
+      slot: 14
+      material: "EMERALD_BLOCK"
+      name: "&aDesactivar mantenimiento global"
+      lore:
+        - "&7Desactiva el mantenimiento global."
+        - ""
+        - "&eClick para ejecutar."
+      command: "maint off global"
+      permission: "servermaintenance.admin"
+
+    schedule:
+      slot: 16
+      material: "CLOCK"
+      name: "&eProgramar mantenimiento"
+      lore:
+        - "&7Programa mantenimiento para global"
+        - "&7o para un servidor especifico."
+        - ""
+        - "&eClick para sugerir comando."
+      suggest_command: "maint schedule "
+      permission: "servermaintenance.command.schedule"
+
+    list:
+      slot: 28
+      material: "PAPER"
+      name: "&fLista de mantenimientos"
+      lore:
+        - "&7Muestra servidores en mantenimiento."
+        - ""
+        - "&eClick para ver lista."
+      command: "maint list"
+      permission: "servermaintenance.command.status"
+
+    discord:
+      slot: 30
+      material: "BELL"
+      name: "&9Discord webhook"
+      lore:
+        - "&7Prueba la conexion con Discord."
+        - ""
+        - "&eClick para probar."
+      command: "maint discord test"
+      permission: "servermaintenance.command.discord"
+
+    reload:
+      slot: 32
+      material: "REPEATER"
+      name: "&dRecargar configuracion"
+      lore:
+        - "&7Recarga configs y mensajes."
+        - ""
+        - "&eClick para recargar."
+      command: "maint reload"
+      permission: "servermaintenance.command.reload"
+
+    close:
+      slot: 34
+      material: "BARRIER"
+      name: "&cCerrar"
+      lore:
+        - "&7Cierra este menu."
+      action: "close"
